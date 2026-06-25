@@ -1,0 +1,4 @@
+git-portable/
+*.zip
+*.exe
+.DS_Store
