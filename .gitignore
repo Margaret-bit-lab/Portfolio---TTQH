@@ -1,4 +1,7 @@
-git-portable/
-*.zip
-*.exe
+.system_generated/
+.tempmediaStorage/
+browser/
+*.webp
+*.log
 .DS_Store
+Thumbs.db

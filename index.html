@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Trang web Portfolio cá nhân của Trần Thị Quỳnh Hương (Margaret) - Cử nhân Kinh tế Phát triển chuyên ngành Phân tích Dữ liệu Kinh tế và Chính sách tại Trường Đại học Kinh tế – Đại học Quốc gia Hà Nội.">
+    <meta name="description" content="Portfolio cá nhân của Trần Thị Quỳnh Hương (Margaret) - Cử nhân Kinh tế Phát triển, chuyên ngành Phân tích Dữ liệu Kinh tế và Chính sách tại Trường Đại học Kinh tế – Đại học Quốc gia Hà Nội.">
     <title>Margaret | Portfolio</title>
     
-    <!-- Google Fonts: Lora (Serif) & Plus Jakarta Sans (Sans-Serif) -->
+    <!-- Google Fonts: Lora (Serif) for elegant touch & Plus Jakarta Sans (Sans-Serif) for modern readability -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- CSS Stylesheet -->
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- FontAwesome for icons -->
+    <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -23,7 +23,7 @@
     <header class="site-header">
         <div class="header-container">
             <a href="#" class="logo">Margaret</a>
-            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -34,39 +34,40 @@
                     <li><a href="#education" class="nav-link">Học vấn</a></li>
                     <li><a href="#skills" class="nav-link">Kỹ năng</a></li>
                     <li><a href="#activities" class="nav-link">Hoạt động</a></li>
+                    <li><a href="#experience" class="nav-link">Kinh nghiệm</a></li>
                     <li><a href="#contact" class="nav-link">Liên hệ</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <!-- Main Content Container -->
+    <!-- Main Content -->
     <main>
         
-        <!-- Hero Section -->
+        <!-- Hero Section (Giới thiệu) -->
         <section id="about" class="hero-section">
             <div class="container hero-container">
                 <div class="hero-content">
-                    <span class="hero-tag">Xin chào, tôi là</span>
+                    <span class="hero-tag">Chào bạn, tôi là</span>
                     <h1 class="hero-title">Trần Thị Quỳnh Hương</h1>
                     <p class="hero-subtitle">Cử nhân Kinh tế Phát triển</p>
                     <p class="hero-description">
-                        Chuyên ngành Phân tích Dữ liệu Kinh tế và Chính sách tại Trường Đại học Kinh tế – Đại học Quốc gia Hà Nội. Học tập và hoạt động nghiên cứu khoa học một cách chỉn chu, hướng tới việc khai phá dữ liệu để thấu hiểu các vấn đề kinh tế và xã hội một cách sâu sắc.
+                        Chuyên ngành Phân tích Dữ liệu Kinh tế và Chính sách tại Trường Đại học Kinh tế – Đại học Quốc gia Hà Nội. Đam mê phân tích số liệu để thấu hiểu và giải quyết các bài toán kinh tế thực tiễn.
                     </p>
                     <div class="hero-actions">
-                        <a href="#contact" class="btn btn-primary">Liên hệ với tôi</a>
-                        <a href="#education" class="btn btn-secondary">Xem học vấn & hoạt động</a>
+                        <a href="#contact" class="btn btn-primary">Kết nối với tôi</a>
+                        <a href="#experience" class="btn btn-secondary">Xem dự án báo cáo</a>
                     </div>
                 </div>
                 <div class="hero-image-wrapper">
                     <div class="hero-image-frame">
-                        <img src="Ảnh/Ảnh cá nhân.jpg" alt="Ảnh chân dung Trần Thị Quỳnh Hương" class="hero-image">
+                        <img src="Ảnh/Ảnh cá nhân.jpg" alt="Trần Thị Quỳnh Hương" class="hero-image">
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Education Section -->
+        <!-- Education Section (Học vấn) -->
         <section id="education" class="section education-section">
             <div class="container">
                 <h2 class="section-title">Học vấn</h2>
@@ -92,14 +93,14 @@
                         <div class="education-details">
                             <div class="detail-group">
                                 <h4>Môn học tiêu biểu:</h4>
-                                <ul>
+                                <ul class="course-list">
                                     <li>Phương pháp Nghiên cứu Kinh tế <span class="grade-badge">A+</span></li>
                                     <li>Phân tích Dữ liệu trong Kinh tế và Kinh doanh <span class="grade-badge">A+</span></li>
                                 </ul>
                             </div>
                             
                             <div class="detail-group">
-                                <h4>Thành tích tiêu biểu:</h4>
+                                <h4>Thành tích:</h4>
                                 <ul class="achievements-list">
                                     <li><i class="fa-solid fa-award award-icon"></i> Học bổng Khuyến khích Học tập (2 học kỳ, năm nhất)</li>
                                     <li><i class="fa-solid fa-trophy trophy-icon"></i> Giải Ba – Cuộc thi Nghiên cứu Khoa học Sinh viên cấp Khoa</li>
@@ -111,121 +112,118 @@
             </div>
         </section>
 
-        <!-- Skills Section -->
+        <!-- Skills Section (Kỹ năng) -->
         <section id="skills" class="section skills-section">
             <div class="container">
-                <h2 class="section-title">Kỹ năng chuyên môn</h2>
+                <h2 class="section-title">Kỹ năng sử dụng</h2>
                 <div class="skills-grid">
                     
-                    <!-- Skill Card 1: Data Analysis -->
+                    <!-- Phân tích dữ liệu -->
                     <div class="skill-card">
-                        <div class="skill-card-icon green-icon">
-                            <i class="fa-solid fa-chart-line"></i>
+                        <div class="skill-icon green-icon">
+                            <i class="fa-solid fa-chart-pie"></i>
                         </div>
-                        <h3>Phân tích Dữ liệu</h3>
-                        <ul class="skill-list">
-                            <li>
-                                <span class="skill-name">SPSS</span>
-                                <span class="skill-desc">Thống kê mô tả & so sánh, Phân tích Nhân tố Khám phá (EFA), Mô hình hồi quy</span>
-                            </li>
-                            <li>
-                                <span class="skill-name">SmartPLS</span>
-                                <span class="skill-desc">Mô hình cấu trúc tuyến tính (PLS – SEM)</span>
-                            </li>
-                            <li>
-                                <span class="skill-name">Power BI</span>
-                                <span class="skill-desc">Xây dựng dashboard, trực quan hóa dữ liệu</span>
-                            </li>
-                            <li>
-                                <span class="skill-name">STATA & PYTHON</span>
-                                <span class="skill-desc">Kiến thức cơ bản về phân tích dữ liệu</span>
-                            </li>
-                        </ul>
+                        <h3>Phân tích dữ liệu</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">SPSS</span>
+                            <span class="skill-tag">SmartPLS</span>
+                            <span class="skill-tag">Power BI</span>
+                            <span class="skill-tag">STATA</span>
+                            <span class="skill-tag">Python</span>
+                        </div>
                     </div>
 
-                    <!-- Skill Card 2: Tools & Design -->
+                    <!-- Công cụ & Thiết kế -->
                     <div class="skill-card">
-                        <div class="skill-card-icon pink-icon">
-                            <i class="fa-solid fa-compass-drafting"></i>
+                        <div class="skill-icon pink-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
                         </div>
                         <h3>Công cụ & Thiết kế</h3>
-                        <ul class="skill-list">
-                            <li>
-                                <span class="skill-name">Microsoft Office</span>
-                                <span class="skill-desc">Word, Excel phục vụ soạn thảo và xử lý số liệu</span>
-                            </li>
-                            <li>
-                                <span class="skill-name">Google Workspace</span>
-                                <span class="skill-desc">Docs, Sheets, Forms tối ưu hóa cộng tác làm việc</span>
-                            </li>
-                            <li>
-                                <span class="skill-name">Canva</span>
-                                <span class="skill-desc">Thiết kế ấn phẩm truyền thông và báo cáo trực quan</span>
-                            </li>
-                        </ul>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Microsoft Word</span>
+                            <span class="skill-tag">Microsoft Excel</span>
+                            <span class="skill-tag">Google Docs</span>
+                            <span class="skill-tag">Google Sheets</span>
+                            <span class="skill-tag">Google Forms</span>
+                            <span class="skill-tag">Canva</span>
+                        </div>
                     </div>
 
-                    <!-- Skill Card 3: Languages -->
+                    <!-- Ngôn ngữ -->
                     <div class="skill-card">
-                        <div class="skill-card-icon mix-icon">
+                        <div class="skill-icon mix-icon">
                             <i class="fa-solid fa-language"></i>
                         </div>
                         <h3>Ngôn ngữ</h3>
-                        <ul class="skill-list language-list">
-                            <li>
-                                <span class="lang-name">Tiếng Việt</span>
-                                <span class="lang-level">Bản xứ</span>
-                            </li>
-                            <li>
-                                <span class="lang-name">Tiếng Anh</span>
-                                <span class="lang-level">Thành thạo trong học thuật & giao tiếp</span>
-                            </li>
-                        </ul>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Tiếng Việt</span>
+                            <span class="skill-tag">Tiếng Anh</span>
+                        </div>
                     </div>
 
                 </div>
             </div>
         </section>
 
-        <!-- Activities Section -->
+        <!-- Activities Section (Hoạt động ngoại khóa) -->
         <section id="activities" class="section activities-section">
             <div class="container">
                 <h2 class="section-title">Hoạt động ngoại khóa</h2>
                 <div class="timeline">
                     
-                    <!-- Timeline Item 1 -->
+                    <!-- Ban Điều phối -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-content">
                             <div class="timeline-header">
-                                <span class="timeline-time">Tháng 9/2024 – Tháng 4/2025</span>
-                                <h3>Ban Điều phối</h3>
-                                <p class="timeline-org">Cộng đồng Sinh viên Kinh tế Nghiên cứu khoa học (RCES) • Hà Nội, Việt Nam</p>
+                                <div class="timeline-title-group">
+                                    <h3>Ban Điều phối</h3>
+                                    <p class="timeline-org">Cộng đồng Sinh viên Kinh tế Nghiên cứu khoa học (RCES)</p>
+                                </div>
+                                <div class="timeline-meta-group">
+                                    <span class="timeline-time">Tháng 9/2024 – Tháng 4/2025</span>
+                                    <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Hà Nội, Việt Nam</span>
+                                </div>
                             </div>
-                            <div class="timeline-body">
-                                <ul class="activity-bullets">
-                                    <li>Tổ chức và điều phối các sự kiện học thuật liên quan đến nghiên cứu khoa học, bao gồm Hội nghị Phát động Nghiên cứu năm học 2024 – 2025 và các sự kiện học thuật khác.</li>
-                                    <li>Thành viên Ban Biên tập chuyên mục Nghiên cứu Khoa học Sinh viên – Số 11 (tháng 12/2024), đăng trên Tạp chí Kinh tế và Kinh doanh của trường; tiếp nhận và tổng hợp bài nghiên cứu của sinh viên từ nhiều trường đại học.</li>
-                                    <li>Tác giả điểm tin "Mục tiêu Tăng trưởng Bền vững của Trung Quốc năm 2024" trong chuyên mục, tổng hợp và phân tích thông tin từ nhiều nguồn học thuật.</li>
-                                </ul>
+                            <div class="timeline-body-grid">
+                                <div class="timeline-text">
+                                    <ul class="activity-bullets">
+                                        <li>Tổ chức và điều phối các sự kiện học thuật liên quan đến nghiên cứu khoa học, bao gồm Hội nghị Phát động Nghiên cứu năm học 2024 – 2025 và các sự kiện học thuật khác.</li>
+                                        <li>Thành viên Ban Biên tập chuyên mục Nghiên cứu Khoa học Sinh viên – Số 11 (tháng 12/2024), đăng trên Tạp chí Kinh tế và Kinh doanh của trường; tiếp nhận và tổng hợp bài nghiên cứu của sinh viên từ nhiều trường đại học.</li>
+                                        <li>Tác giả điểm tin "Mục tiêu Tăng trưởng Bền vững của Trung Quốc năm 2024" trong chuyên mục, tổng hợp và phân tích thông tin từ nhiều nguồn học thuật.</li>
+                                    </ul>
+                                </div>
+                                <div class="timeline-image-wrapper">
+                                    <img src="Ảnh/Ảnh Chuyên mục Nghiên cứu khoa học Sinh viên số 11 - 2024.JPG" alt="Chuyên mục Nghiên cứu khoa học Sinh viên số 11 - 2024" class="timeline-img">
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Timeline Item 2 -->
+                    <!-- Cộng tác viên -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-content">
                             <div class="timeline-header">
-                                <span class="timeline-time">Tháng 11/2023 – Tháng 8/2024</span>
-                                <h3>Cộng tác viên</h3>
-                                <p class="timeline-org">Cộng đồng Sinh viên Kinh tế Nghiên cứu khoa học (RCES) • Hà Nội, Việt Nam</p>
+                                <div class="timeline-title-group">
+                                    <h3>Cộng tác viên</h3>
+                                    <p class="timeline-org">Cộng đồng Sinh viên Kinh tế Nghiên cứu khoa học (RCES)</p>
+                                </div>
+                                <div class="timeline-meta-group">
+                                    <span class="timeline-time">Tháng 11/2023 – Tháng 8/2024</span>
+                                    <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Hà Nội, Việt Nam</span>
+                                </div>
                             </div>
-                            <div class="timeline-body">
-                                <ul class="activity-bullets">
-                                    <li>Lên kế hoạch nội dung cho R-Talk 2024: khảo sát nhu cầu sinh viên, thiết kế nội dung thảo luận cho diễn giả khách mời.</li>
-                                    <li>Ban tổ chức Defense Trial 2024 – chương trình giúp sinh viên thực hành bảo vệ đề tài nghiên cứu trước hội đồng học thuật.</li>
-                                </ul>
+                            <div class="timeline-body-grid">
+                                <div class="timeline-text">
+                                    <ul class="activity-bullets">
+                                        <li>Lên kế hoạch nội dung cho R-Talk 2024: khảo sát nhu cầu sinh viên, thiết kế nội dung thảo luận cho diễn giả khách mời.</li>
+                                        <li>Ban tổ chức Defense Trial 2024 – chương trình giúp sinh viên thực hành bảo vệ đề tài nghiên cứu trước hội đồng học thuật.</li>
+                                    </ul>
+                                </div>
+                                <div class="timeline-image-wrapper">
+                                    <img src="Ảnh/Ảnh sự kiện Defense Trial.jpg" alt="Sự kiện Defense Trial 2024" class="timeline-img">
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -234,42 +232,136 @@
             </div>
         </section>
 
-        <!-- Contact Section -->
+        <!-- Experience Section (Kinh nghiệm làm việc) -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2 class="section-title">Kinh nghiệm làm việc</h2>
+                
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-company-group">
+                            <div class="company-logo-avatar">SSI</div>
+                            <div>
+                                <h3>Thực tập sinh</h3>
+                                <p class="company-name">Công ty Cổ phần Chứng khoán SSI</p>
+                            </div>
+                        </div>
+                        <div class="experience-meta">
+                            <span class="badge badge-pink">Thực tập trong 2 tháng</span>
+                            <span class="location"><i class="fa-solid fa-location-dot"></i> Hà Nội, Việt Nam</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-body">
+                        <p class="experience-desc">
+                            Thực hiện các báo cáo mô hình kinh doanh của doanh nghiệp qua framework <strong>4M + Money = 5M</strong>.
+                        </p>
+                        
+                        <div class="products-container">
+                            <h4 class="products-title"><i class="fa-solid fa-folder-open"></i> Sản phẩm báo cáo phân tích cổ phiếu</h4>
+                            
+                            <div class="products-grid">
+                                
+                                <!-- Product Card 1: PAN -->
+                                <a href="Báo cáo cổ phiếu Công ty Cổ phần Chứng khoán SSI/PAN - Công ty cổ phần PAN.pdf" target="_blank" class="product-card">
+                                    <div class="product-img-wrapper">
+                                        <img src="Ảnh/pan.png" alt="Báo cáo PAN - Công ty cổ phần PAN" class="product-img">
+                                        <div class="product-overlay">
+                                            <span class="view-btn"><i class="fa-solid fa-file-pdf"></i> Xem báo cáo</span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <h5>PAN</h5>
+                                        <p>Công ty Cổ phần PAN</p>
+                                    </div>
+                                </a>
+
+                                <!-- Product Card 2: PNJ -->
+                                <a href="Báo cáo cổ phiếu Công ty Cổ phần Chứng khoán SSI/PNJ - CTCP Vàng bạc Đá quý Phú Nhuận.pdf" target="_blank" class="product-card">
+                                    <div class="product-img-wrapper">
+                                        <img src="Ảnh/pnj.png" alt="Báo cáo PNJ - CTCP Vàng bạc Đá quý Phú Nhuận" class="product-img">
+                                        <div class="product-overlay">
+                                            <span class="view-btn"><i class="fa-solid fa-file-pdf"></i> Xem báo cáo</span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <h5>PNJ</h5>
+                                        <p>CTCP Vàng bạc Đá quý Phú Nhuận</p>
+                                    </div>
+                                </a>
+
+                                <!-- Product Card 3: VCB -->
+                                <a href="Báo cáo cổ phiếu Công ty Cổ phần Chứng khoán SSI/VCB - Ngân hàng TMCP Ngoại thương Việt Nam.pdf" target="_blank" class="product-card">
+                                    <div class="product-img-wrapper">
+                                        <img src="Ảnh/vcb.png" alt="Báo cáo VCB - Ngân hàng TMCP Ngoại thương Việt Nam" class="product-img">
+                                        <div class="product-overlay">
+                                            <span class="view-btn"><i class="fa-solid fa-file-pdf"></i> Xem báo cáo</span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <h5>VCB</h5>
+                                        <p>Ngân hàng TMCP Ngoại thương Việt Nam</p>
+                                    </div>
+                                </a>
+
+                                <!-- Product Card 4: VJC -->
+                                <a href="Báo cáo cổ phiếu Công ty Cổ phần Chứng khoán SSI/VJC - Công ty Cổ phần Hàng không Vietjet .pdf" target="_blank" class="product-card">
+                                    <div class="product-img-wrapper">
+                                        <img src="Ảnh/vjc.png" alt="Báo cáo VJC - Công ty Cổ phần Hàng không Vietjet" class="product-img">
+                                        <div class="product-overlay">
+                                            <span class="view-btn"><i class="fa-solid fa-file-pdf"></i> Xem báo cáo</span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <h5>VJC</h5>
+                                        <p>Công ty Cổ phần Hàng không Vietjet</p>
+                                    </div>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section (Liên hệ) -->
         <section id="contact" class="section contact-section">
             <div class="container contact-container">
-                <div class="contact-info-panel">
-                    <h2 class="section-title text-left">Thông tin liên hệ</h2>
-                    <p class="contact-intro">
-                        Nếu bạn muốn trao đổi thêm về học thuật, nghiên cứu khoa học hoặc cơ hội hợp tác, xin vui lòng kết nối qua các kênh dưới đây:
-                    </p>
-                    <div class="contact-details">
+                <h2 class="section-title">Liên hệ</h2>
+                <div class="contact-card">
+                    <div class="contact-grid">
+                        
                         <div class="contact-item">
-                            <div class="contact-icon">
+                            <div class="contact-icon-wrapper green-icon">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
                             <div class="contact-text">
                                 <span class="contact-label">Email</span>
-                                <a href="mailto:tranthiquynhhuong0912@gmail.com" class="contact-value">tranthiquynhhuong0912@gmail.com</a>
+                                <a href="mailto:tranthiquynhhuong0912@gmail.com" class="contact-val">tranthiquynhhuong0912@gmail.com</a>
                             </div>
                         </div>
+
                         <div class="contact-item">
-                            <div class="contact-icon">
+                            <div class="contact-icon-wrapper pink-icon">
                                 <i class="fa-solid fa-phone"></i>
                             </div>
                             <div class="contact-text">
                                 <span class="contact-label">Điện thoại</span>
-                                <a href="tel:+84968422823" class="contact-value">+84 968 422 823</a>
+                                <a href="tel:+84968422823" class="contact-val">+84 968 422 823</a>
                             </div>
                         </div>
+
                         <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fa-solid fa-map-location-dot"></i>
+                            <div class="contact-icon-wrapper mix-icon">
+                                <i class="fa-solid fa-map-pin"></i>
                             </div>
                             <div class="contact-text">
-                                <span class="contact-label">Địa điểm</span>
-                                <span class="contact-value">Hà Nội, Việt Nam</span>
+                                <span class="contact-label">Địa chỉ</span>
+                                <span class="contact-val">Hà Nội, Việt Nam</span>
                             </div>
                         </div>
+
                     </div>
                 </div>
             </div>
@@ -279,10 +371,12 @@
 
     <!-- Footer -->
     <footer class="site-footer">
-        <p>Trần Thị Quỳnh Hương</p>
+        <div class="container">
+            <p class="footer-name">Trần Thị Quỳnh Hương</p>
+        </div>
     </footer>
 
-    <!-- JavaScript File -->
+    <!-- Custom Script -->
     <script src="script.js"></script>
 </body>
 </html>

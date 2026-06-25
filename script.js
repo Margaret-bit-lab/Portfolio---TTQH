@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     
     // ==========================================================================
-    // MOBILE NAVIGATION TOGGLE
+    // MOBILE NAVIGATION MENU
     // ==========================================================================
     const mobileToggle = document.querySelector('.mobile-nav-toggle');
     const navMenu = document.querySelector('.nav-menu');
@@ -9,12 +9,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (mobileToggle && navMenu) {
         mobileToggle.addEventListener('click', () => {
+            const isOpen = navMenu.classList.contains('open');
+            
             mobileToggle.classList.toggle('active');
             navMenu.classList.toggle('open');
+            mobileToggle.setAttribute('aria-expanded', !isOpen);
             
-            // Toggle hamburger icon animation
+            // Hamburger icon morph animation
             const spans = mobileToggle.querySelectorAll('span');
-            if (mobileToggle.classList.contains('active')) {
+            if (!isOpen) {
                 spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
                 spans[1].style.opacity = '0';
                 spans[2].style.transform = 'rotate(-45deg) translate(6px, -6px)';
@@ -25,11 +28,12 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        // Close menu when clicking on a link
+        // Close menu when clicking on nav-link
         navLinks.forEach(link => {
             link.addEventListener('click', () => {
                 mobileToggle.classList.remove('active');
                 navMenu.classList.remove('open');
+                mobileToggle.setAttribute('aria-expanded', 'false');
                 
                 const spans = mobileToggle.querySelectorAll('span');
                 spans[0].style.transform = 'none';
@@ -45,11 +49,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const sections = document.querySelectorAll('section[id]');
     
     function highlightNavLink() {
-        const scrollY = window.pageYOffset;
+        const scrollY = window.scrollY;
         
         sections.forEach(current => {
             const sectionHeight = current.offsetHeight;
-            const sectionTop = current.offsetTop - 100; // Offset for header height
+            const sectionTop = current.offsetTop - 120; // Header height offset
             const sectionId = current.getAttribute('id');
             
             if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
@@ -61,23 +65,27 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     
     window.addEventListener('scroll', highlightNavLink);
+    // Call once initially to highlight correct link on load
+    highlightNavLink();
 
     // ==========================================================================
-    // SCROLL ANIMATIONS (FADE-IN EFFECT)
+    // INTERSECTION OBSERVER FOR FADE-IN ANIMATIONS
     // ==========================================================================
-    const animatedElements = document.querySelectorAll('.education-card, .skill-card, .timeline-item, .contact-item');
+    const animatedElements = document.querySelectorAll(
+        '.education-card, .skill-card, .timeline-item, .experience-card, .contact-card'
+    );
     
-    // Add initial css state for animation in JS to ensure usability if JS is disabled
+    // Set initial animated styles
     animatedElements.forEach(el => {
         el.style.opacity = '0';
-        el.style.transform = 'translateY(20px)';
-        el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
     });
 
     const observerOptions = {
-        root: null, // viewport
+        root: null,
         rootMargin: '0px',
-        threshold: 0.15 // trigger when 15% of the element is visible
+        threshold: 0.12 // Trigger when 12% is visible
     };
 
     const scrollObserver = new IntersectionObserver((entries, observer) => {
@@ -85,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (entry.isIntersecting) {
                 entry.target.style.opacity = '1';
                 entry.target.style.transform = 'translateY(0)';
-                observer.unobserve(entry.target); // Stop observing once animated
+                observer.unobserve(entry.target); // Animate only once
             }
         });
     }, observerOptions);
